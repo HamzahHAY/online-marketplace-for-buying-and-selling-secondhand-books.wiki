@@ -1,11 +1,14 @@
 ## online-marketplace-for-buying-and-selling-secondhand-books
-### two page front for buying and selling 
-1. customer selling and buying  
-1. stakeholder(manager ,support, developer)
-### role
+### introduction 
+our system help group of people to found there book in less price  
+
+### Actor/role
 *  picturing before selling 
 * no return or exchange
 * writer description
+*  customer selling and buying  
+*  stakeholder(manager ,support, developer)
+
 ### functional requirement
 * upload photo 
 * rate the item
