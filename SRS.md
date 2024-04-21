@@ -9,6 +9,10 @@ with lower price or want book their version is end. this web serves many countri
 * selling:  
 * buying: 
 
+### Use Case
+
+<img width="473" alt="design 2" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/ac7215a7-ed9e-494e-a3ce-918103e6f48e">
+
 ### Functional requirement
 * The website shall upload photo 
 * The website shall allow to rate the item
@@ -31,8 +35,4 @@ with lower price or want book their version is end. this web serves many countri
 ### Context
 
 ![Capture hand](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/31d2cd3c-1cd8-4000-bf40-57f9eb60b90e)
-
-### Use Case
-
-<img width="473" alt="design 2" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/ac7215a7-ed9e-494e-a3ce-918103e6f48e">
 
