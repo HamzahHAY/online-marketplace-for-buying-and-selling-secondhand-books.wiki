@@ -11,7 +11,8 @@ with lower price or want book their version is end. this web serves many countri
 
 ### Use Case
 
-<img width="473" alt="design 2" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/ac7215a7-ed9e-494e-a3ce-918103e6f48e">
+
+![Untitled Diagram drawio](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/cf81bb47-ef8d-4d31-b79f-0c8fe8d2260c)
 
 ### Functional requirement
 * The website shall upload photo 
