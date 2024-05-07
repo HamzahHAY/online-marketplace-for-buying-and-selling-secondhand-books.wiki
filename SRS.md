@@ -8,6 +8,9 @@ with lower price or want book their version is end. this web serves many countri
 ### Actors/Role
 * seller : but the item don't need it yet and seller it on the web    
 * buyer :search for a book in  smaller amount or for the book there version don't available in shop  
+### Context
+
+![yh](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/f270bd5c-3768-46d3-ae7f-bbc183c3f5f2)
 
 ### Use Case
 
@@ -33,7 +36,5 @@ with lower price or want book their version is end. this web serves many countri
 
   
 
-### Context
 
-![yh](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/f270bd5c-3768-46d3-ae7f-bbc183c3f5f2)
 
