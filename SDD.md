@@ -13,8 +13,6 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
   ### overview
  our online secondhand bookstore, a vibrant hub for book lovers seeking affordable and sustainable reading options. Our platform is dedicated to providing a diverse selection of pre-owned books, catering to a wide range of interests and tastes 
 
-### component
- 
 ### interaction 
 ![Capture de2](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/89918e8b-f153-4628-9a54-c8d0332474f7)
 
@@ -27,3 +25,7 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 
 ### site map
 <img width="512" alt="Screenshot 2024-05-07 141140" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/81d1355b-b4e0-4471-a087-a118d06bd5fe">
+
+## UI Design 
+### Wireframes
+
