@@ -16,6 +16,7 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 ### component
  
 ### interaction 
+![Capture de2](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/89918e8b-f153-4628-9a54-c8d0332474f7)
 
 ##  Design Model
 ### ER MODEL
