@@ -28,5 +28,11 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 
 ## UI Design 
 ### Wireframes
+![0](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/20c15fd1-80b1-4c2e-8588-21cc74f11683)
+![1](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/4e0ddd91-6628-4e2e-a142-8a7e2cc3cc31)
+![2](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/6f0d2f3f-88e7-43ab-9e18-6cf4cb68a976)
+![3](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/32333d54-e39a-4baa-a7cd-c2f9a52917e3)
+![4](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/0239ccdf-e542-417c-8305-8353a8f764d2)
+![5](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/2aed6135-6c6f-41ac-aa6b-228fb394c91b)
 
 https://www.figma.com/design/1bKcJw4viaWnK24DMGY963/Figma-basics?node-id=0%3A1&t=6bvECLABdxlZ5aRo-1
