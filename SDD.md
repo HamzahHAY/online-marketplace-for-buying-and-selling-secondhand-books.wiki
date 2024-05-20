@@ -36,3 +36,18 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 ![5](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/2aed6135-6c6f-41ac-aa6b-228fb394c91b)
 
 https://www.figma.com/design/1bKcJw4viaWnK24DMGY963/Figma-basics?node-id=0%3A1&t=6bvECLABdxlZ5aRo-1
+
+## navigantion
+
+* menu page : before user login to  their account menu of available item outcrop to user their choice their item need and check price and read description
+* track order :can track their order after their confirm the order and her payment successfully  
+*  dashboard : can user see the notification and go home and show message 
+
+## UI Components
+
+
+
+
+# Dependencies
+* mapping : like google map to tracking their order and when accept the order set their location 
+* payment way : choice their way like credit card , apple pay and check if their card valid 
