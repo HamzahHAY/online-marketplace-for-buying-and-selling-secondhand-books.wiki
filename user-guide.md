@@ -3,7 +3,8 @@
 1. [overveiw ](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/user-guide/_edit#ui-overview)
 
 ***
-# introductio 
+# introduction
+ your platform for buying and selling used books. Whether you're a book lover looking for affordable reads or someone wanting to give their pre-loved books a new home, we've got you covered. This guide will walk you through everything you need to know to get started.
 
 
 # UI overview 
