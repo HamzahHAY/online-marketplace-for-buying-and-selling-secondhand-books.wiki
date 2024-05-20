@@ -47,5 +47,8 @@ with lower price or want book their version is end. this web serves many countri
 * security for information  
 * Secure payment methods
 * User data and book listings must be stored securely
-### Assumptions
+### Assumption 
+*  Customers want cheaper alternatives to new books.
+*  Variety and Quality
+*  Responsive support for users.
 
