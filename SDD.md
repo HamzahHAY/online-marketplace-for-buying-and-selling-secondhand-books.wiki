@@ -1,3 +1,11 @@
+# Table of Content
+1. Introduction
+1.  Architecture for web system 
+1. Design Model
+1. UI Design
+1. Dependencies
+1. site map
+
 # Introduction 
 
  ## purpose 
@@ -27,8 +35,6 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 ###  Schema 
 <img width="540" alt="design 24" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/24ca679c-ee26-4832-9800-aa89ded2c648">
 
-### site map
-<img width="512" alt="Screenshot 2024-05-07 141140" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/81d1355b-b4e0-4471-a087-a118d06bd5fe">
 
 ## UI Design 
 ### Wireframes
@@ -49,9 +55,14 @@ https://www.figma.com/design/1bKcJw4viaWnK24DMGY963/Figma-basics?node-id=0%3A1&t
 
 ## UI Components
 
-
-
+* Home Page: include  Bestsellers Section ,New Arrivals Section, Recommended for You Section
+* Book Detail : include Book Images (Multiple Angles),Title ,Author, Price
+* Checkout : include Information Form ,Payment Information Form
 
 # Dependencies
 * mapping : like google map to tracking their order and when accept the order set their location 
 * payment way : choice their way like credit card , apple pay and check if their card valid 
+
+
+# site map
+<img width="512" alt="Screenshot 2024-05-07 141140" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163129681/81d1355b-b4e0-4471-a087-a118d06bd5fe">
