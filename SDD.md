@@ -1,10 +1,10 @@
 # Table of Content
-1. Introduction
-1.  Architecture for web system 
-1. Design Model
-1. UI Design
-1. Dependencies
-1. site map
+1. [introduction ](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#introduction)
+1.  [Architecture for web system ](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#architecture-for-web-system)
+1. [Design model ](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#design-model)
+1. [UI design ](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#ui-design)
+1. [dependencies](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#dependencies)
+1. [site map](https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/wiki/SDD/_edit#site-map)
 
 # Introduction 
 
