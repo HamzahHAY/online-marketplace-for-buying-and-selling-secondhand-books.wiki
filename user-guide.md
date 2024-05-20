@@ -15,4 +15,8 @@
 
 .<img width="542" alt="6" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/34879989-25da-477d-9f58-6dd3ad1000e1">
 
+* show user choice and total of price
+
 * <img width="557" alt="7" src="https://github.com/HamzahHAY/online-marketplace-for-buying-and-selling-secondhand-books/assets/163130705/18fdddba-8c6b-497c-af79-6adae9c16878">
+ 
+* select location and choice payment way and confirm order 
