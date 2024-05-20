@@ -29,3 +29,4 @@ these website offer a diverse selection of pre-owned books work to bridge the ga
 ## UI Design 
 ### Wireframes
 
+https://www.figma.com/design/1bKcJw4viaWnK24DMGY963/Figma-basics?node-id=0%3A1&t=6bvECLABdxlZ5aRo-1
